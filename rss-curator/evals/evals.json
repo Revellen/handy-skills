@@ -1,0 +1,23 @@
+{
+  "skill_name": "rss-curator",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我订阅 Stratechery 博客",
+      "expected_output": "Agent should search for Stratechery RSS feed URL, validate it, and add it to config.yaml via addSource()",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "获取今天所有订阅源的最新内容，去重后输出为 HTML 日报页面",
+      "expected_output": "Agent should call runFetchOnly() with today's date, then render the data using the HTML template and save to output/",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "我想取消订阅 OpenAI Blog，然后把今天的内容整理到飞书文档里",
+      "expected_output": "Agent should call removeSource() with the OpenAI Blog feed URL, then fetch today's content, and use lark-doc skill to create a Feishu document with the curated items",
+      "files": []
+    }
+  ]
+}

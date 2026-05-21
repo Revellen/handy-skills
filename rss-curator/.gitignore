@@ -1,0 +1,6 @@
+node_modules/
+data/
+output/
+
+# Personal config — copy from config.yaml.example and edit locally
+# config.yaml

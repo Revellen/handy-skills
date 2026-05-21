@@ -1,0 +1,19 @@
+rss_sources:
+  - url: https://simonwillison.net/atom/everything/
+    name: Simon Willison
+  - url: https://www.youtube.com/feeds/videos.xml?channel_id=UCYO_jab_esuFRV4b17AJtAw
+    name: 3Blue1Brown
+    type: youtube
+  - url: http://arxiv.org/rss/cs.AI
+    name: arXiv cs.AI
+    type: arxiv
+  - url: https://www.lennysnewsletter.com/p/feed
+    name: Lenny's Podcast
+    type: podcast
+special_sources:
+  github-trending:
+    enabled: true
+template:
+  title: Daily Digest
+  subtitle: Your personal information newspaper
+  language: zh-CN
